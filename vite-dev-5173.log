@@ -1,0 +1,16 @@
+
+> taman-bunga-new-celosia@1.0.0 dev
+> vite --host 0.0.0.0 --port 5173 --open=false
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m417[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.28.208.1:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.20.10.12:[1m5173[22m/[39m
+[2m14.02.04[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/NavBar.vue, /src/components/NavBar.vue?vue&type=style&index=0&scoped=c3ceb15a&lang.css[22m
+[2m14.02.04[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/EventsView.vue, /src/views/EventsView.vue?vue&type=style&index=0&scoped=bd09e813&lang.css[22m
+[2m14.02.05[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/CafeView.vue, /src/views/CafeView.vue?vue&type=style&index=0&scoped=358427c7&lang.css[22m
+[2m14.07.14[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/NavBar.vue[22m
+[2m14.07.41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/NavBar.vue?vue&type=style&index=0&scoped=c3ceb15a&lang.css[22m
+[2m14.07.53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/NavBar.vue?vue&type=style&index=0&scoped=c3ceb15a&lang.css[22m

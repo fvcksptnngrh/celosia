@@ -1,0 +1,22 @@
+{
+  "name": "taman-bunga-new-celosia",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Immersive single-page experience for Taman Bunga New Celosia.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node scripts/layout-regression.mjs",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "vue": "^3.4.21",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.2.8"
+  }
+}
