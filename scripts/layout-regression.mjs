@@ -7,6 +7,7 @@ function readRequiredFile(path) {
 }
 
 const pkg = JSON.parse(readRequiredFile('package.json'));
+const vercel = JSON.parse(readRequiredFile('vercel.json'));
 const nav = readRequiredFile('src/components/NavBar.vue');
 const visitorInfo = readRequiredFile('src/components/VisitorInfo.vue');
 const app = readRequiredFile('src/App.vue');
@@ -79,6 +80,11 @@ const facility = cssBlock(visitorInfo, '.facility');
 assert.match(facility, /touch-action\s*:\s*pan-y\s*;/, 'Facility cards should preserve vertical touch scrolling');
 
 assert.ok(pkg.dependencies?.['vue-router'], 'vue-router must be installed as an app dependency');
+assert.ok(Array.isArray(vercel.rewrites), 'Vercel config must define SPA rewrites');
+assert.ok(
+  vercel.rewrites.some((rule) => rule.source === '/(.*)' && rule.destination === '/index.html'),
+  'Vercel config must rewrite direct Vue Router URLs to index.html'
+);
 
 assert.match(main, /import\s+router\s+from\s+['"]\.\/router['"]/, 'main.js must import the app router');
 assert.match(main, /\.use\(router\)\.mount\(['"]#app['"]\)/, 'Vue app must install router before mounting');
